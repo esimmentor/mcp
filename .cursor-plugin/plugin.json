@@ -1,0 +1,8 @@
+{
+  "name": "esim-mentor",
+  "displayName": "eSIM Mentor",
+  "version": "1.1.0",
+  "description": "Compare travel eSIM plans from reviewed providers, cheapest first, with dated prices.",
+  "homepage": "https://esimmentor.com/ai/",
+  "mcpServers": "../mcp.json"
+}

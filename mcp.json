@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "esim-mentor": { "type": "http", "url": "https://esimmentor.com/mcp" }
+  }
+}
