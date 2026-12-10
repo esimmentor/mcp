@@ -3,8 +3,25 @@
   "name": "com.esimmentor/esim-comparator",
   "title": "eSIM Mentor",
   "description": "Compare travel eSIM plans from reviewed providers: cheapest first, dated prices, trip planning.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://esimmentor.com/ai/",
-  "icons": [{"src": "https://esimmentor.com/wp-content/uploads/2026/10/esim-mentor-icon.png", "mimeType": "image/png", "sizes": ["512x512"]}],
-  "remotes": [{"type": "streamable-http", "url": "https://esimmentor.com/mcp"}]
+  "icons": [
+    {
+      "src": "https://esimmentor.com/wp-content/uploads/2026/12/esim-mentor-logo-400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://esimmentor.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/esimmentor/mcp",
+    "source": "github"
+  }
 }
