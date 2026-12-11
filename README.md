@@ -1,5 +1,7 @@
 # eSIM Mentor MCP server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/esimmentor/mcp) [![Claude connector](https://img.shields.io/badge/Claude-connector-087F58)](https://claude.ai/directory/connectors/esim-mentor) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.esimmentor%2Fesim--comparator-12233F)](https://registry.modelcontextprotocol.io/v0/servers?search=com.esimmentor)
+
 Homepage: https://esimmentor.com/ai/
 
 Compare travel eSIM plans from reviewed providers inside any AI assistant. Ask for a destination, trip length and data amount and get plans ordered by price only, each with the date the price was checked on the provider's own site.
