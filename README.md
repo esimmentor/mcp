@@ -33,7 +33,7 @@ Results come with interactive plan cards in hosts that support MCP Apps (Claude,
 
 **Claude (web, desktop, mobile):** Settings, Connectors, Add custom connector, paste `https://esimmentor.com/mcp`.
 
-**ChatGPT:** open [eSIM Mentor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b1abdefc7f08191840d855b5a3b95a1) and click Add.
+**ChatGPT:** open [eSIM Mentor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b1abdefc7f08191840d855b5a3b95a1) and click **Install plugin**.
 
 **Claude Code:**
 ```
@@ -49,6 +49,8 @@ claude mcp add --transport http esim-mentor https://esimmentor.com/mcp
 ```
 gemini extensions install https://github.com/esimmentor/mcp
 ```
+
+Step-by-step guide for every app (ChatGPT, Claude, Perplexity, Le Chat, Manus, Cursor, VS Code): https://esimmentor.com/find-cheapest-esim-chatgpt-claude/
 
 ## Example prompts
 
