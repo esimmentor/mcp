@@ -1,6 +1,6 @@
 # eSIM Mentor MCP server
 
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/esimmentor/mcp) [![Claude connector](https://img.shields.io/badge/Claude-connector-087F58)](https://claude.ai/directory/connectors/esim-mentor) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.esimmentor%2Fesim--comparator-12233F)](https://registry.modelcontextprotocol.io/v0/servers?search=com.esimmentor)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/esimmentor/mcp) [![Claude connector](https://img.shields.io/badge/Claude-connector-087F58)](https://claude.ai/directory/connectors/esim-mentor) [![ChatGPT plugin](https://img.shields.io/badge/ChatGPT-plugin-12233F)](https://chatgpt.com/plugins/plugin_asdk_app_6b1abdefc7f08191840d855b5a3b95a1) [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.esimmentor%2Fesim--comparator-12233F)](https://registry.modelcontextprotocol.io/v0/servers?search=com.esimmentor)
 
 Homepage: https://esimmentor.com/ai/
 
@@ -33,7 +33,7 @@ Results come with interactive plan cards in hosts that support MCP Apps (Claude,
 
 **Claude (web, desktop, mobile):** Settings, Connectors, Add custom connector, paste `https://esimmentor.com/mcp`.
 
-**ChatGPT:** Settings, Apps and Connectors, Advanced, Developer mode, Create, paste `https://esimmentor.com/mcp`, authentication None.
+**ChatGPT:** open [eSIM Mentor in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b1abdefc7f08191840d855b5a3b95a1) and click Add.
 
 **Claude Code:**
 ```
